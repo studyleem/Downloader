@@ -1,11 +1,11 @@
 # Drive ID report - FBISE
 
-Updated: 2026-12-20T15:46:45Z UTC
+Updated: 2026-12-20T23:46:40Z UTC
 
-- Crawl: in progress (1288 pages crawled, 9 waiting in queue)
+- Crawl: COMPLETE (1288 pages crawled, 0 waiting in queue)
 - IDs found: **1203**
-- Copied to Drive: **70**
-- Waiting to be copied: **1133**
+- Copied to Drive: **75**
+- Waiting to be copied: **1128**
 - Private / not downloadable (skipped): **0**
 
 ## Errors (retried up to 3 times)
@@ -18,8 +18,11 @@ Updated: 2026-12-20T15:46:45Z UTC
 - 10LWJgJvnAAYjoDtm5-PMxLUNupaZPGum : Exception: Access denied: DriveApp.
 - 10cfg0mE9w5TWfwq2jb_ag4YMyKVWNXYM : Exception: Access denied: DriveApp.
 - 10jvEupxtekRtAJrFF-RKceQXI90f8wQU : Exception: Access denied: DriveApp.
+- 11OLj4ov0FEFEthk0cXm3HmyGJ6T3z3oW : Exception: Access denied: DriveApp.
 - 11RVG2V507poolB2KHjQ9-B9UvFO7GXI- : Exception: Access denied: DriveApp.
 - 11o057lSlUmZEDf6WhZa6dzEkbEPmlzjb : Exception: Access denied: DriveApp.
+- 12BnEYk13S40HNvRUe8VrxUJmuq84hrof : Exception: Access denied: DriveApp.
+- 12Eb4qR5q9dN7VcXMXxl8B44Lx8mqTwSh : Exception: Access denied: DriveApp.
 - 13yOa-oTMdzMEhNqjeQ9w3NLZnQ3v83Sw : Exception: Access denied: DriveApp.
 - 14aO-aFGnbB8B-GxFxa3ZHU64gACLcY7n : Exception: Access denied: DriveApp.
 - 15b9Hk2jojEsaXyWldSxpkXdJX2yZoiOZ : Exception: Access denied: DriveApp.
@@ -29,3 +32,12 @@ Updated: 2026-12-20T15:46:45Z UTC
 - https://studyplusplus.com/fbise/7/mathematics
 - https://studyplusplus.com/fbise/5/urdu/chapter-24
 - https://studyplusplus.com/fbise/9/biology-urdu
+- https://studyplusplus.com/fbise/9/mathematics/chapter-4-miscellaneous
+- https://studyplusplus.com/fbise/10/mathematics/exercise-10-1
+- https://studyplusplus.com/fbise/9/mathematics/chapter-5-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-8-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-6-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-7-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-10-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-11-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-9-miscellaneous
