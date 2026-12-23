@@ -1,11 +1,11 @@
 # Drive ID report - FBISE
 
-Updated: 2026-12-23T06:26:01Z UTC
+Updated: 2026-12-23T17:30:14Z UTC
 
 - Crawl: COMPLETE (1288 pages crawled, 0 waiting in queue)
 - IDs found: **1203**
-- Copied to Drive: **123**
-- Waiting to be copied: **1080**
+- Copied to Drive: **128**
+- Waiting to be copied: **1075**
 - Private / not downloadable (skipped): **0**
 
 ## Errors (retried up to 3 times)
@@ -38,6 +38,8 @@ Updated: 2026-12-23T06:26:01Z UTC
 - 15AH7CgR1ESrY1rff5NxL14Oh-wtxZyPd : Exception: Access denied: DriveApp.
 - 15R3n5GyP4ONQsEaAEQTpjePlgiuDvajx : Exception: Access denied: DriveApp.
 - 15b9Hk2jojEsaXyWldSxpkXdJX2yZoiOZ : Exception: Access denied: DriveApp.
+- 15ggFnKnXIfauIpaGC-Y9Vhbd27M7_nRQ : Exception: Access denied: DriveApp.
+- 15lm-HLtrv8LFl5wOVm-8m4RZvLKMr4dr : Exception: Access denied: DriveApp.
 
 ## Pages that kept failing
 
