@@ -1,11 +1,11 @@
 # Drive ID report - FBISE
 
-Updated: 2026-12-28T00:11:41Z UTC
+Updated: 2026-12-28T07:17:21Z UTC
 
-- Crawl: in progress (1653 pages crawled, 922 waiting in queue)
+- Crawl: in progress (1971 pages crawled, 605 waiting in queue)
 - IDs found: **1203**
-- Copied to Drive: **218**
-- Waiting to be copied: **985**
+- Copied to Drive: **222**
+- Waiting to be copied: **981**
 - Private / not downloadable (skipped): **0**
 
 ## Errors (retried up to 3 times)
