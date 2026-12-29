@@ -1,11 +1,11 @@
 # Drive ID report - FBISE
 
-Updated: 2026-12-29T07:36:39Z UTC
+Updated: 2026-12-29T18:14:56Z UTC
 
-- Crawl: in progress (2576 pages crawled, 12 waiting in queue)
+- Crawl: in progress (2576 pages crawled, 9 waiting in queue)
 - IDs found: **1203**
-- Copied to Drive: **244**
-- Waiting to be copied: **959**
+- Copied to Drive: **250**
+- Waiting to be copied: **953**
 - Private / not downloadable (skipped): **0**
 
 ## Errors (retried up to 3 times)
@@ -70,6 +70,9 @@ Updated: 2026-12-29T07:36:39Z UTC
 - 1CqnSOgaOtItxHXWQVsGtSE157vtDRSpX : Exception: Access denied: DriveApp.
 - 1DeNW_dtandVbi47chkM18_9VA0Qtkz6B : Exception: Access denied: DriveApp.
 - 1Dj9dmqHUxyVt3Y1C5P73NPEy94i9ivlZ : Exception: Access denied: DriveApp.
+- 1EH9Ej5AVXKlfrNvTXFMqrwj55fV-g9ug : Exception: Access denied: DriveApp.
+- 1EPOtZ_SRPo_Kve4bD8SDH2tJnTd8B-V- : Exception: Access denied: DriveApp.
+- 1Ei2SsqkFH_A7DC7rc6f9nYYJ5VxzTcaZ : Exception: Access denied: DriveApp.
 
 ## Pages that kept failing
 
@@ -85,3 +88,6 @@ Updated: 2026-12-29T07:36:39Z UTC
 - https://studyplusplus.com/fbise/9/mathematics/chapter-10-miscellaneous
 - https://studyplusplus.com/fbise/9/mathematics/chapter-11-miscellaneous
 - https://studyplusplus.com/fbise/9/mathematics/chapter-9-miscellaneous
+- https://studyplusplus.com/fbise/7/mathematics
+- https://studyplusplus.com/fbise/5/urdu/chapter-24
+- https://studyplusplus.com/fbise/9/biology-urdu
