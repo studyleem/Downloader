@@ -1,11 +1,11 @@
 # Drive ID report - FBISE
 
-Updated: 2026-12-29T18:14:56Z UTC
+Updated: 2026-12-30T01:31:36Z UTC
 
-- Crawl: in progress (2576 pages crawled, 9 waiting in queue)
+- Crawl: in progress (2576 pages crawled, 3 waiting in queue)
 - IDs found: **1203**
-- Copied to Drive: **250**
-- Waiting to be copied: **953**
+- Copied to Drive: **261**
+- Waiting to be copied: **942**
 - Private / not downloadable (skipped): **0**
 
 ## Errors (retried up to 3 times)
@@ -91,3 +91,9 @@ Updated: 2026-12-29T18:14:56Z UTC
 - https://studyplusplus.com/fbise/7/mathematics
 - https://studyplusplus.com/fbise/5/urdu/chapter-24
 - https://studyplusplus.com/fbise/9/biology-urdu
+- https://studyplusplus.com/fbise/9/mathematics/chapter-5-miscellaneous
+- https://studyplusplus.com/fbise/10/mathematics/exercise-10-1
+- https://studyplusplus.com/fbise/9/mathematics/chapter-4-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-7-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-6-miscellaneous
+- https://studyplusplus.com/fbise/9/mathematics/chapter-8-miscellaneous
